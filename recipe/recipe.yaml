@@ -2,6 +2,7 @@ context:
   name: csp-bot
   version: "2.1.0"
 
+
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
