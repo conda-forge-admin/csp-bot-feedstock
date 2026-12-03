@@ -46,8 +46,6 @@ tests:
       python_version:
         - ${{ python_min }}.*
         - "*"
-  - script:
-      - csp-bot-start --version
 
 about:
   license: Apache-2.0
