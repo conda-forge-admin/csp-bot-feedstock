@@ -1,6 +1,6 @@
 context:
   name: csp-bot
-  version: "2.1.0"
+  version: "2.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/csp-bot/csp_bot-${{ version }}.tar.gz
-  sha256: c6295c634522237beb308a62f625f07d82b549cc2cbde8bda6ebd7fcc27d527e
+  sha256: 85140eedb9139b9fcba1ec6543e91263b80e63805617ab9225426527c1b0f2f2
 
 build:
   number: 0
